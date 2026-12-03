@@ -2,7 +2,7 @@
 
 Open `index.html` in a browser to view the site. The navigation links connect the home page to separate pages for the Greeks, Romans, Buddhism, and Freemasonry.
 
-The site is designed for the BYU–Idaho Restored Gospel and World Religions project. Replace or add your name, class section, and any required personal reflection before submitting.
+The site is designed for the BYU–Idaho Restored Gospel and World Religions project.
 
 The four recurring lenses are:
 
